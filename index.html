@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the Seedance Prompt Assistant Chrome extension.">
+  <title>Privacy Policy · Seedance Prompt Assistant</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b12;
+      --panel: rgba(17, 23, 36, 0.72);
+      --line: rgba(174, 191, 226, 0.16);
+      --text: #f4f7fb;
+      --muted: #aab4c5;
+      --blue: #61d2ff;
+      --purple: #a98cff;
+      --green: #7cffb2;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(78, 102, 190, 0.18), transparent 36rem),
+        radial-gradient(circle at 100% 18%, rgba(124, 83, 214, 0.12), transparent 32rem),
+        var(--bg);
+      font: 15px/1.75 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--blue); }
+    .shell { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 56px 0 72px; }
+    .hero, .card {
+      background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(31,42,66,.025)), var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 24px 70px rgba(0,0,0,.24);
+      backdrop-filter: blur(20px) saturate(1.2);
+    }
+
+    .hero { padding: clamp(28px, 6vw, 52px); border-radius: 28px; }
+    .eyebrow { color: var(--purple); font-size: 12px; font-weight: 750; letter-spacing: .16em; }
+    h1 { max-width: 720px; margin: 12px 0 12px; font-size: clamp(34px, 7vw, 58px); line-height: 1.08; letter-spacing: -.04em; }
+    .subtitle { max-width: 680px; margin: 0; color: var(--muted); font-size: 17px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 26px; color: #cbd3df; font-size: 13px; }
+    .meta span:first-child::before { color: var(--green); content: "●"; margin-right: 8px; }
+
+    .summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0; }
+    .summary div { padding: 18px; border-radius: 18px; background: rgba(14,20,31,.66); border: 1px solid var(--line); }
+    .summary b { display: block; margin-bottom: 4px; color: #eef3fb; font-size: 14px; }
+    .summary span { color: var(--muted); font-size: 13px; line-height: 1.55; }
+
+    .card { margin-top: 14px; padding: clamp(22px, 5vw, 38px); border-radius: 22px; }
+    h2 { margin: 0 0 14px; font-size: 22px; letter-spacing: -.02em; }
+    h3 { margin: 28px 0 8px; color: #e3eaff; font-size: 16px; }
+    p { margin: 9px 0; color: #c7d0de; }
+    ul { margin: 10px 0; padding-left: 21px; color: #c7d0de; }
+    li + li { margin-top: 7px; }
+    strong { color: #f5f7fb; }
+    .en { margin-top: 22px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.08); }
+    .en h3 { margin-top: 0; color: var(--blue); }
+    footer { padding: 26px 8px 0; color: #7f8b9e; font-size: 12px; text-align: center; }
+
+    @media (max-width: 700px) {
+      .shell { width: min(100% - 22px, 920px); padding-top: 24px; }
+      .summary { grid-template-columns: 1fr; }
+      .hero, .card { border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow">SEEDANCE PROMPT ASSISTANT</div>
+      <h1>隐私政策<br><span lang="en">Privacy Policy</span></h1>
+      <p class="subtitle">本政策说明 Seedance Prompt Assistant Chrome 扩展如何处理 API 配置、参考图片、提示词和本地历史记录。</p>
+      <div class="meta"><span>生效日期 / Effective date: 2026-08-13</span><span>适用于 / Applies to: Chrome Extension v1.0.1+</span></div>
+    </header>
+
+    <section class="summary" aria-label="Privacy summary">
+      <div><b>本地优先</b><span>API 配置、历史记录和项目素材保存在当前浏览器。</span></div>
+      <div><b>直接连接</b><span>生成请求直接发送至用户选择的 AI Provider。</span></div>
+      <div><b>无追踪</b><span>扩展不包含广告、分析 SDK 或跨站浏览追踪。</span></div>
+    </section>
+
+    <section class="card">
+      <h2>中文说明</h2>
+
+      <h3>1. 产品与运营方</h3>
+      <p>Seedance Prompt Assistant 是一款独立开发的第三方 AI 视频提示词辅助工具。它不隶属于 Seedance、字节跳动或任何 AI Provider，也不代表官方合作或认可。</p>
+
+      <h3>2. 我们不建立用户数据服务器</h3>
+      <p>扩展没有由开发者运营的账户系统、分析服务器或用户数据库。开发者不会通过自有服务器接收或保存您的 API Key、参考图片、提示词、历史记录或浏览活动。</p>
+
+      <h3>3. API Key 与 AI 配置</h3>
+      <ul>
+        <li>您填写的 Provider、API Key、Base URL、模型名称和连接状态保存在 <strong>chrome.storage.local</strong> 中。</li>
+        <li>API Key 仅用于认证您主动发起的连接测试、描述优化、提示词生成和定向修改请求。</li>
+        <li>连接测试使用最小文字请求，不发送参考图片。</li>
+        <li>API Key 会随请求直接发送给您选择的 AI Provider，不会发送给扩展开发者。</li>
+      </ul>
+
+      <h3>4. 参考图片与提示词处理</h3>
+      <p>当您点击生成、优化或修改功能时，扩展可能将您选择的参考图片、输入文字、生成参数及完成任务所需的 Seedance 规则上下文直接发送给当前配置的 AI Provider。扩展不会读取网页内容，也不会在后台自动上传图片。</p>
+      <p>第三方 AI Provider 对请求内容的保存、训练和删除规则由其自身隐私政策及您的账户设置决定。使用前请查看所选 Provider 的条款。</p>
+
+      <h3>5. 本地历史记录</h3>
+      <p>为支持历史恢复，扩展可在本地保存参考图片副本、缩略图、Brief、生成参数、提示词结果和最近的修改版本。此数据保存在当前 Chrome 浏览器的扩展存储中，不会同步到开发者服务器。历史记录最多保留 20 条，并可在扩展内清空。</p>
+
+      <h3>6. 权限用途</h3>
+      <ul>
+        <li><strong>storage：</strong>保存 API 配置、连接状态、生成参数和历史记录。</li>
+        <li><strong>unlimitedStorage：</strong>避免参考图片和提示词历史超过默认本地存储配额而保存失败。</li>
+        <li><strong>主机权限：</strong>仅用于连接用户选择的 AI Provider；自定义 API 域名需要用户授权。</li>
+      </ul>
+
+      <h3>7. 数据出售、广告与追踪</h3>
+      <p>扩展不出售用户数据，不使用用户数据进行广告定向、信用评估或与单一用途无关的分析，不收集网站内容或浏览历史，也不包含第三方广告或遥测 SDK。</p>
+
+      <h3>8. 数据控制与删除</h3>
+      <p>您可以在扩展中清空历史记录、删除 API Key 或恢复配置。卸载扩展或清除该扩展的 Chrome 本地数据会移除保存在浏览器中的数据。已发送给 AI Provider 的内容应按照该 Provider 提供的控制方式管理。</p>
+
+      <h3>9. 隐私政策更新与联系我们</h3>
+      <p>如果本扩展的数据处理方式发生变化，我们会及时更新本隐私政策，并在页面中注明更新日期。</p>
+      <p>如果您对本隐私政策、数据处理方式或扩展使用过程中遇到的问题有任何疑问，可以通过以下方式联系我们：</p>
+      <p><strong>开发者邮箱：</strong><a href="mailto:1589580804@qq.com">1589580804@qq.com</a></p>
+
+      <div class="en" lang="en">
+        <h2>English</h2>
+
+        <h3>1. Product and operator</h3>
+        <p>Seedance Prompt Assistant is an independently developed, unofficial AI video-prompt assistant. It is not affiliated with or endorsed by Seedance, ByteDance, or any AI provider.</p>
+
+        <h3>2. No developer-operated user-data server</h3>
+        <p>The extension has no developer-operated account system, analytics server, or user database. The developer does not receive or store your API keys, reference images, prompts, history, or browsing activity on its own servers.</p>
+
+        <h3>3. API keys and AI configuration</h3>
+        <ul>
+          <li>Your provider, API key, base URL, model, and connection state are stored in <strong>chrome.storage.local</strong>.</li>
+          <li>Your API key is used only to authenticate connection tests and AI requests that you initiate.</li>
+          <li>A connection test sends a minimal text-only request and does not send reference images.</li>
+          <li>The key is sent directly to your selected AI provider and is not sent to the extension developer.</li>
+        </ul>
+
+        <h3>4. Reference images and prompts</h3>
+        <p>When you request generation, polishing, or revision, the extension may send the reference images you selected, your text, generation settings, and the Seedance rule context needed for the task directly to your configured AI provider. It does not read website content and does not upload images automatically in the background.</p>
+        <p>Retention, training, and deletion of data received by an AI provider are governed by that provider's privacy policy and your account settings.</p>
+
+        <h3>5. Local history</h3>
+        <p>To restore previous work, the extension may locally store copies and thumbnails of reference images, briefs, parameters, generated prompts, and recent revision versions. This information remains in the extension's local Chrome storage and is not synchronized to a developer server. Up to 20 history items are retained and can be cleared in the extension.</p>
+
+        <h3>6. Permissions</h3>
+        <ul>
+          <li><strong>storage:</strong> saves API settings, connection state, generation parameters, and history.</li>
+          <li><strong>unlimitedStorage:</strong> prevents image-based history from failing when it exceeds Chrome's default local-storage quota.</li>
+          <li><strong>Host permissions:</strong> connect only to the AI provider selected by the user; custom API origins require user authorization.</li>
+        </ul>
+
+        <h3>7. No sale, advertising, or tracking</h3>
+        <p>The extension does not sell user data, use it for targeted advertising or credit decisions, collect website content or browsing history, or include advertising and analytics SDKs.</p>
+
+        <h3>8. Control and deletion</h3>
+        <p>You can clear history, remove an API key, or reset settings in the extension. Uninstalling the extension or clearing its Chrome storage removes locally saved data. Data already sent to an AI provider must be managed through that provider's controls.</p>
+
+        <h3>9. Privacy policy updates and contact</h3>
+        <p>If this extension's data practices change, we will update this Privacy Policy promptly and indicate the updated date on this page.</p>
+        <p>If you have questions about this Privacy Policy, our data practices, or your use of the extension, please contact us:</p>
+        <p><strong>Developer email:</strong> <a href="mailto:1589580804@qq.com">1589580804@qq.com</a></p>
+      </div>
+    </section>
+
+    <footer>Seedance Prompt Assistant · Unofficial third-party tool</footer>
+  </main>
+</body>
+</html>
